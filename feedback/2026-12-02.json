@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-02",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 0,
+      "total": 80,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 1,
+    "best_score": 0.3747
+  },
+  "worst_open_positions": [
+    {
+      "symbol": "PGR",
+      "unrealized_pnl": -7.26,
+      "pnl_pct": -1.58
+    },
+    {
+      "symbol": "WM",
+      "unrealized_pnl": -4.28,
+      "pnl_pct": -0.88
+    },
+    {
+      "symbol": "AON",
+      "unrealized_pnl": -2.7273,
+      "pnl_pct": -0.8
+    }
+  ],
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- The external research module produced **0 matches out of 80 candidates** over the past 14\u202fdays, indicating a complete lack of actionable signals for today\u2019s selections.  \n- The three worst open positions (PGR\u202f\u2011\u202f\u20111.58\u202f%, WM\u202f\u2011\u202f\u20110.88\u202f%, AON\u202f\u2011\u202f\u20110.80\u202f%) are all in **insurance\u2011related or utilities sectors**, suggesting the research filter may be overlooking sector\u2011specific risk flags.  \n- Verify whether the research database includes recent earnings\u2011miss or regulatory\u2011risk alerts for PGR, WM, and AON, as these could have prevented their selection.  \n- Consider adding a **sector\u2011exposure guardrail** that flags any candidate from sectors that have generated a net negative unrealized P&L in the current open\u2011position set.  \n- Review the \u201cignored\u2011research\u201d cluster to determine if the matching algorithm is too restrictive (e.g., overly tight keyword or score thresholds) and broaden criteria to capture at least a minimal subset of the 80 screened candidates."
+}
