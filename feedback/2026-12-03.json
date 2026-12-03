@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-03",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 0,
+      "total": 80,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 1,
+    "best_score": 1.0118
+  },
+  "worst_open_positions": [
+    {
+      "symbol": "AON",
+      "unrealized_pnl": -2.4973,
+      "pnl_pct": -0.73
+    }
+  ],
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- The external research module produced **0 matches out of 80 candidates** over the past 14\u202fdays, indicating a complete lack of actionable signals for today\u2019s selections.  \n- The only under\u2011performing open position is **AON**, currently down **\u20110.73\u202f%** (\u2011$2.4973). Verify whether sector\u2011specific news or earnings risk for AON was missed by the research filter.  \n- Because no research hits were generated, the bot may be ignoring entire clusters of candidates; consider expanding the research query scope or lowering the relevance threshold to capture more potential picks.  \n- Flag any candidates from sectors that historically correlate with AON\u2019s performance (e.g., insurance/financial services) for additional manual review tomorrow."
+}
