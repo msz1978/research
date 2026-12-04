@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-04",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 6,
+      "total": 80,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 6,
+      "total": 80,
+      "history_days": 14
+    },
+    {
+      "iteration": 3,
+      "matched": 6,
+      "total": 80,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 3,
+    "best_score": 1.1095
+  },
+  "worst_open_positions": [
+    {
+      "symbol": "AON",
+      "unrealized_pnl": -7.8773,
+      "pnl_pct": -2.3
+    },
+    {
+      "symbol": "WM",
+      "unrealized_pnl": -4.64,
+      "pnl_pct": -0.95
+    }
+  ],
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- Research module matched only 6 out of 80 total items across multiple history days, indicating an extremely low utilization rate of suggested watchlists and universe candidates (DIS, RSG, SN).\n- Filter constraints or candidate matching logic need rigorous verification tomorrow to understand why 74 out of 80 items were ignored or unmatched.\n- Sector focus and selection criteria must be reassessed for DIS, RSG, and SN to determine if the candidate generation is misaligned with active market conditions.\n- Avoid flags should be placed on underperforming sectors represented by current open laggards like AON (-2.3%) and WM (-0.95%) if they overlap with research suggestions."
+}
