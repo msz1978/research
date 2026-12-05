@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-05",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 0,
+      "total": 80,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 1,
+    "best_score": 1.1108
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- Research module produced **0 matches out of 80** candidates in the last 14\u202fdays \u2013 the selection filter is currently too restrictive or not hooked into the bot.\n- Verify whether sector\u2011level risk flags are blanket\u2011blocking entire groups; consider relaxing or tier\u2011ranking those flags to let at least a few sectors pass.\n- Identify any ignored research clusters (e.g., mid\u2011cap tech, consumer staples) that historically deliver high Sharpe ratios and test their inclusion.\n- Check the relevance\u2011scoring thresholds; a modest lower bound may allow a minimal set of candidates to be evaluated each day.\n- Schedule a quick sanity check for tomorrow to confirm that the research pipeline yields **\u22651** candidate before the trading loop starts."
+}
