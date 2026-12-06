@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-06",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 0,
+      "total": 80,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 1,
+    "best_score": 1.1154
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- The external research module returned 0 matches out of 80 candidates over the past 14\u202fdays, indicating an overly restrictive selection filter.  \n- Verify whether sector\u2011level constraints or candidate\u2011risk thresholds are unintentionally excluding viable opportunities.  \n- Consider relaxing or adjusting the \u201cignored\u2011research\u201d clustering logic to allow at least a minimal set of candidates each day.  \n- Flag any sector\u2011specific risk parameters that may be set to zero, which could be preventing the module from surfacing candidates in historically strong sectors."
+}
