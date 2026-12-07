@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-07",
+  "watchlist": [
+    {
+      "symbol": "CSCO",
+      "thesis": "The November pullback was followed by a sustained recovery from the Nov 20 close of $90.64 to $109.46 on Dec 4, with Friday closing above VWAP on more than 23 million shares; the trend is constructive, although Tuesday's investor meetings warrant monitoring for event-driven volatility."
+    },
+    {
+      "symbol": "WDC",
+      "thesis": "Western Digital advanced from $263.78 on Nov 6 to $315.64 on Dec 4 and remains above its late-November consolidation zone, with Friday closing above VWAP on 5.3 million shares; the sharp recent run-up and retreat from the $337 area argue for a pullback entry rather than chasing."
+    }
+  ],
+  "sector_notes": "Semiconductors and AI infrastructure were the clearest areas of weakness into Dec 4, with major chip and infrastructure names sharply lower and Monday's premarket still pressured by Nvidia filing and AI-spending concerns; this argues against broad high-beta technology exposure. Gold-related equities and selected defensive healthcare names showed relative resilience, while the broad market faces a high-impact FOMC decision on Dec 9 and CPI on Dec 10, favoring selective setups and reduced gap exposure.",
+  "earnings_flags": [
+    {
+      "symbol": "AVGO",
+      "date": "2026-12-09",
+      "note": "Broadcom will report Q4 and FY2026 results after the U.S. market close; the release falls inside the intended swing horizon and creates material overnight gap risk."
+    },
+    {
+      "symbol": "CIEN",
+      "date": "2026-12-10",
+      "note": "Ciena will report fiscal Q4 and year-end 2026 results before the U.S. market open; the event creates immediate gap risk."
+    }
+  ],
+  "universe_suggestions": [
+    "MU",
+    "SNDK",
+    "MSFT",
+    "AAPL",
+    "AMZN",
+    "META",
+    "GOOGL",
+    "GOOG",
+    "INTC",
+    "TSM",
+    "MRVL",
+    "PANW",
+    "CRWD",
+    "NBIS",
+    "GEV",
+    "PLTR",
+    "COST",
+    "WMT",
+    "CSCO",
+    "DELL",
+    "NET",
+    "COHR",
+    "NFLX",
+    "IBM",
+    "STX",
+    "V",
+    "TXN",
+    "CRM",
+    "MRNA",
+    "JNJ",
+    "BAC",
+    "ABBV",
+    "QCOM",
+    "CAT",
+    "FTNT",
+    "WDC",
+    "MRK",
+    "PG",
+    "MA",
+    "COIN",
+    "ACN",
+    "UNH",
+    "LLY",
+    "GLD",
+    "GDX",
+    "XOM",
+    "JPM",
+    "GS",
+    "ADBE",
+    "ADSK",
+    "ADI",
+    "AMAT",
+    "LRCX",
+    "KLAC",
+    "CSX",
+    "GE",
+    "ABT",
+    "KO",
+    "CVX",
+    "HD"
+  ],
+  "avoid": [
+    {
+      "symbol": "NVDA",
+      "reason": "The Dec 4 selloff and further Monday premarket weakness coincide with a delayed 10-Q filing and disclosed internal-control weaknesses, leaving material governance and gap risk."
+    },
+    {
+      "symbol": "AVGO",
+      "reason": "The Dec 4 decline and Monday semiconductor weakness precede confirmed Dec 9 earnings; the event risk is incompatible with an ordinary 1\u201314 day swing entry."
+    },
+    {
+      "symbol": "AMD",
+      "reason": "The Dec 4 close fell 3.02% on heavy turnover and Monday premarket reports indicate continued semiconductor weakness; wait for stabilization and renewed relative strength."
+    },
+    {
+      "symbol": "TSLA",
+      "reason": "The Dec 4 decline was followed by a reported Monday premarket drop after merger discussions with SpaceX ended, creating unusually high headline and gap risk."
+    },
+    {
+      "symbol": "ORCL",
+      "reason": "The Dec 4 close fell 3.90% and remained below VWAP after a sharp recent drawdown; the technical structure is not suitable for a fresh momentum-long entry."
+    },
+    {
+      "symbol": "MSTR",
+      "reason": "The Dec 4 session fell 8.42% with elevated turnover and the stock remains exposed to high crypto-beta volatility, making risk/reward unsuitable for a conventional swing setup."
+    },
+    {
+      "symbol": "CRWV",
+      "reason": "The Dec 4 decline of 5.11% and weak AI-infrastructure sentiment leave a deteriorating short-term structure with elevated volatility."
+    },
+    {
+      "symbol": "IONQ",
+      "reason": "The Dec 4 decline of 6.80% and close materially below VWAP indicate strong selling pressure and an unstable high-beta setup."
+    },
+    {
+      "symbol": "NOW",
+      "reason": "The Dec 4 decline of 4.07% with a close well below VWAP signals weak near-term price structure; wait for a base and recovery before reconsideration."
+    },
+    {
+      "symbol": "APP",
+      "reason": "The Dec 4 decline of 2.64% followed a wide intraday range and failed to establish a clean continuation close; risk/reward is inferior to stronger, steadier setups."
+    },
+    {
+      "symbol": "NXPI",
+      "reason": "The Dec 4 decline of 3.24% and close 1.38% below VWAP add to broad semiconductor weakness; avoid until the sector and relative strength recover."
+    }
+  ],
+  "fetched_at": "2026-12-07T14:30:26.817537+00:00"
+}
