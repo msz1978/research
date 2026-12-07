@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-07",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 0,
+      "total": 75,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 0,
+      "total": 75,
+      "history_days": 14
+    },
+    {
+      "iteration": 3,
+      "matched": 12,
+      "total": 75,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 3,
+    "best_score": 0.4375
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- 12 matches out of 75 total research items across the 14-day history show low utilization; verify why 63 items went unused.\n- Watchlist and universe suggestions include CSCO, WDC, AAPL, GOOGL, JNJ, MSFT, PG, V, WMT, and XOM; focus candidate selection on these names tomorrow.\n- Two research modules recorded 0 matches out of 75 over 14 days; audit their filtering criteria for excessive strictness.\n- Avoid broad sector expansion until the current 10-stock universe (AAPL, CSCO, GOOGL, JNJ, MSFT, PG, V, WDC, WMT, XOM) yields higher match rates."
+}
