@@ -1,166 +1,81 @@
 {
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-07",
   "watchlist": [
     {
-      "symbol": "SN",
-      "thesis": "S&P 500 inclusion effective Dec 2 follows 14 consecutive quarters of double-digit sales growth and 21.2% Q3 revenue growth; the index-rebalance catalyst is attractive, but the extended advance calls for post-open confirmation rather than chasing."
+      "symbol": "CSCO",
+      "thesis": "The November pullback was followed by a sustained recovery from the Nov 20 close of $90.64 to $109.46 on Dec 4, with Friday closing above VWAP on more than 23 million shares; the trend is constructive, although Tuesday's investor meetings warrant monitoring for event-driven volatility."
     },
     {
-      "symbol": "DIS",
-      "thesis": "Q4 FY26 revenue rose 16% and adjusted EPS reached $1.77, while streaming and Experiences improved; the Nov 30 close above VWAP with roughly $3.0 billion in turnover supports continuation, though disciplined entries remain important."
-    },
-    {
-      "symbol": "RSG",
-      "thesis": "Q3 revenue grew 8.2%, EPS rose 9.7%, and the board authorized $5 billion of buybacks; the strong technical reading and Nov 30 close above VWAP support a steadier industrial and defensive continuation setup."
-    },
-    {
-      "symbol": "EW",
-      "thesis": "Q3 sales grew 10.5%, adjusted EPS rose 19%, and management raised 2026 sales and EPS guidance; the strong technical reading remains constructive, but the Nov 30 pullback and weak healthcare sector require a reclaim before entry."
-    },
-    {
-      "symbol": "BDX",
-      "thesis": "Q4 revenue increased 5.4%, free cash flow rose 42.5%, and a $19 billion U.S. investment program supports the thesis; the Nov 30 pullback is manageable, but the Dec 10 Investor Day adds near-term event risk."
-    },
-    {
-      "symbol": "GEHC",
-      "thesis": "Q3 revenue rose 7.2%, adjusted EPS grew 25.1%, and full-year guidance was raised; despite a strong technical reading, the Nov 30 decline below VWAP and soft healthcare sector make this a conditional reclaim setup."
+      "symbol": "WDC",
+      "thesis": "Western Digital advanced from $263.78 on Nov 6 to $315.64 on Dec 4 and remains above its late-November consolidation zone, with Friday closing above VWAP on 5.3 million shares; the sharp recent run-up and retreat from the $337 area argue for a pullback entry rather than chasing."
     }
   ],
-  "sector_notes": "Communication Services and Information Technology led the Nov 30 rebound, with the Nasdaq up 1.45% and Alphabet and AI-linked shares driving much of the advance; however, November still ended with the S&P 500 down 3.1% and the Nasdaq down 3.8%, while decliners outnumbered advancers. Energy was November's weakest sector and technology was among the weakest despite the late-session rebound, leaving leadership concentrated in a narrow group of mega-cap communication and AI names; breadth and elevated volatility favor selective, confirmation-based entries over chasing gaps.",
+  "sector_notes": "Semiconductors and AI infrastructure were the clearest areas of weakness into Dec 4, with major chip and infrastructure names sharply lower and Monday's premarket still pressured by Nvidia filing and AI-spending concerns; this argues against broad high-beta technology exposure. Gold-related equities and selected defensive healthcare names showed relative resilience, while the broad market faces a high-impact FOMC decision on Dec 9 and CPI on Dec 10, favoring selective setups and reduced gap exposure.",
   "earnings_flags": [
     {
-      "symbol": "MRVL",
-      "date": "2026-12-01",
-      "note": "Q3 FY27 results and the related conference call are scheduled after the market close; treat the release as overnight gap risk."
+      "symbol": "AVGO",
+      "date": "2026-12-09",
+      "note": "Broadcom will report Q4 and FY2026 results after the U.S. market close; the release falls inside the intended swing horizon and creates material overnight gap risk."
     },
     {
-      "symbol": "SNOW",
-      "date": "2026-12-02",
-      "note": "Q3 FY27 earnings webcast is scheduled for Dec 2; avoid initiating a swing position immediately ahead of the release."
-    },
-    {
-      "symbol": "DG",
-      "date": "2026-12-03",
-      "note": "Q3 FY26 results and conference call are scheduled before the market open; excluded from the watchlist through the event."
+      "symbol": "CIEN",
+      "date": "2026-12-10",
+      "note": "Ciena will report fiscal Q4 and year-end 2026 results before the U.S. market open; the event creates immediate gap risk."
     }
   ],
   "universe_suggestions": [
-    "AAPL",
-    "NVDA",
-    "GOOGL",
-    "MSFT",
-    "TSLA",
-    "GOOG",
-    "META",
-    "AMD",
-    "AMZN",
-    "AVGO",
-    "MRNA",
-    "INTC",
-    "LLY",
-    "TSM",
-    "V",
-    "WMT",
-    "BE",
-    "WDC",
-    "PLTR",
-    "PANW",
-    "MRVL",
-    "COST",
-    "XOM",
-    "CRWD",
-    "ORCL",
-    "CSCO",
-    "QCOM",
-    "JNJ",
-    "CAT",
-    "LRCX",
-    "DELL",
-    "STX",
-    "ABBV",
-    "MA",
-    "AMAT",
-    "APP",
-    "GEV",
-    "ADI",
-    "CRWV",
-    "COHR",
-    "LITE",
-    "CVX",
-    "SNOW",
-    "JPM",
-    "DIS",
-    "NFLX",
-    "HD",
-    "TXN",
-    "KLAC",
-    "UNH",
-    "RSG",
-    "BDX",
-    "EW",
-    "SN",
-    "GEHC",
-    "BAM",
-    "MRSH",
-    "EL",
-    "DG",
-    "PG",
-    "KO",
-    "BRK.B",
-    "GS",
-    "BAC",
-    "CRM",
-    "GILD",
-    "ASML",
-    "NET",
-    "NOW",
-    "LIN",
-    "ANET"
+    "NVDA", "MU", "SNDK", "AMD", "TSLA", "MSFT", "AAPL", "AMZN", "AVGO", "META",
+    "GOOGL", "GOOG", "INTC", "ORCL", "TSM", "MRVL", "PANW", "MSTR", "CRWD", "NBIS",
+    "GEV", "PLTR", "COST", "CRWV", "WMT", "CSCO", "DELL", "NET", "COHR", "NFLX",
+    "IBM", "STX", "V", "TXN", "CRM", "MRNA", "JNJ", "BAC", "ABBV", "QCOM",
+    "APP", "CAT", "FTNT", "WDC", "MRK", "NXPI", "PG", "MA", "NOW", "COIN",
+    "ACN", "UNH", "LLY", "GLD", "GDX", "XOM", "JPM", "GS", "ADBE", "ADSK",
+    "ADI", "AMAT", "LRCX", "KLAC", "CSX", "GE", "ABT", "KO", "CVX", "HD"
   ],
   "avoid": [
     {
-      "symbol": "DG",
-      "reason": "Q3 FY26 results are confirmed for Dec 3 before the market open, inside the intended 1–14 day holding window; wait for post-earnings price discovery."
-    },
-    {
-      "symbol": "EL",
-      "reason": "The strong technical screen is not confirmed by the broader fundamental and risk profile, leaving an unfavorable cross-domain setup."
-    },
-    {
-      "symbol": "BAM",
-      "reason": "Technical strength is offset by weaker overall and macro readings while financials lagged on Nov 30; the current evidence does not justify a fresh swing entry."
-    },
-    {
-      "symbol": "MRSH",
-      "reason": "The current technical reading is offset by weak macro alignment and a below-VWAP Nov 30 close, so the move lacks cross-domain confirmation."
-    },
-    {
-      "symbol": "GOOGL",
-      "reason": "The 6% Nov 30 rebound is countered by a bearish technical reading, price below its recent volume value area and negative forward EPS consensus; treat it as a rebound, not a confirmed continuation."
-    },
-    {
-      "symbol": "PANW",
-      "reason": "A sharp Nov 30 gain and strong relative strength are offset by weak financial-health indicators and a weaker overall reading; avoid chasing until cross-domain confirmation improves."
-    },
-    {
-      "symbol": "CRWD",
-      "reason": "The one-day rebound does not offset a neutral technical reading, elevated volatility and thin profitability versus peers; wait for a cleaner base."
-    },
-    {
-      "symbol": "STX",
-      "reason": "Despite a strong Nov 30 advance, the current technical reading is strongly bearish, so the price spike is not a validated continuation setup."
-    },
-    {
       "symbol": "NVDA",
-      "reason": "The Nov 30 rebound follows a severe November decline and coincides with CEO testimony on AI export controls from Dec 1–3, creating headline and overnight gap risk."
+      "reason": "The Dec 4 selloff and further Monday premarket weakness coincide with a delayed 10-Q filing and disclosed internal-control weaknesses, leaving material governance and gap risk."
     },
     {
-      "symbol": "BE",
-      "reason": "The 14% Nov 30 jump is an extreme single-session move without validated multi-session trend evidence; do not chase the gap."
+      "symbol": "AVGO",
+      "reason": "The Dec 4 decline and Monday semiconductor weakness precede confirmed Dec 9 earnings; the event risk is incompatible with an ordinary 1–14 day swing entry."
+    },
+    {
+      "symbol": "AMD",
+      "reason": "The Dec 4 close fell 3.02% on heavy turnover and Monday premarket reports indicate continued semiconductor weakness; wait for stabilization and renewed relative strength."
+    },
+    {
+      "symbol": "TSLA",
+      "reason": "The Dec 4 decline was followed by a reported Monday premarket drop after merger discussions with SpaceX ended, creating unusually high headline and gap risk."
+    },
+    {
+      "symbol": "ORCL",
+      "reason": "The Dec 4 close fell 3.90% and remained below VWAP after a sharp recent drawdown; the technical structure is not suitable for a fresh momentum-long entry."
+    },
+    {
+      "symbol": "MSTR",
+      "reason": "The Dec 4 session fell 8.42% with elevated turnover and the stock remains exposed to high crypto-beta volatility, making risk/reward unsuitable for a conventional swing setup."
     },
     {
       "symbol": "CRWV",
-      "reason": "The 11% Nov 30 surge creates elevated gap and volatility risk without sufficient multi-session confirmation for a swing entry."
+      "reason": "The Dec 4 decline of 5.11% and weak AI-infrastructure sentiment leave a deteriorating short-term structure with elevated volatility."
+    },
+    {
+      "symbol": "IONQ",
+      "reason": "The Dec 4 decline of 6.80% and close materially below VWAP indicate strong selling pressure and an unstable high-beta setup."
+    },
+    {
+      "symbol": "NOW",
+      "reason": "The Dec 4 decline of 4.07% with a close well below VWAP signals weak near-term price structure; wait for a base and recovery before reconsideration."
+    },
+    {
+      "symbol": "APP",
+      "reason": "The Dec 4 decline of 2.64% followed a wide intraday range and failed to establish a clean continuation close; risk/reward is inferior to stronger, steadier setups."
+    },
+    {
+      "symbol": "NXPI",
+      "reason": "The Dec 4 decline of 3.24% and close 1.38% below VWAP add to broad semiconductor weakness; avoid until the sector and relative strength recover."
     }
   ]
 }
