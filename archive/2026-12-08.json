@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-08",
+  "watchlist": [],
+  "sector_notes": "Monday's grouped-market data showed broad weakness: SPY fell 0.51%, QQQ 0.40% and IWM 1.26%; energy (XLE -1.19%), financials (XLF -0.92%) and industrials (XLI -1.21%) underperformed, while communication services (XLC +0.42%) and gold miners (GDXJ +0.96%) were relatively resilient. Technology was mixed rather than uniformly weak (XLK -0.39%), with sharp dispersion across AI and semiconductor-linked names; Reuters reported a cautious premarket rebound on Dec 8 after the AI-led selloff. The Dec 9 FOMC decision and Dec 10 CPI create elevated event risk, so no fresh swing-long setup is promoted without multi-session trend confirmation.",
+  "earnings_flags": [
+    {
+      "symbol": "AVGO",
+      "date": "2026-12-09",
+      "note": "Broadcom confirmed Q4 and FY2026 results after the U.S. market close; material overnight gap risk."
+    },
+    {
+      "symbol": "CIEN",
+      "date": "2026-12-10",
+      "note": "Ciena confirmed fiscal Q4 and year-end 2026 results before the U.S. market open; material gap risk."
+    },
+    {
+      "symbol": "COST",
+      "date": "2026-12-10",
+      "note": "Costco's official investor calendar lists Q1 FY2027 earnings results and call; event falls within the swing horizon."
+    }
+  ],
+  "universe_suggestions": [
+    "MU",
+    "SNDK",
+    "AAPL",
+    "META",
+    "MSFT",
+    "AMD",
+    "AMZN",
+    "GOOGL",
+    "TSM",
+    "INTC",
+    "LLY",
+    "ORCL",
+    "MRVL",
+    "GEV",
+    "MSTR",
+    "WMT",
+    "DELL",
+    "CSCO",
+    "APP",
+    "PLTR",
+    "SHOP",
+    "NFLX",
+    "LRCX",
+    "AMAT",
+    "NBIS",
+    "KO",
+    "MRK",
+    "TXN",
+    "UNH",
+    "IBM",
+    "NET",
+    "JPM",
+    "BAC",
+    "CAT",
+    "XOM",
+    "JNJ",
+    "RBLX",
+    "NOW",
+    "UBER",
+    "ABBV",
+    "PEP",
+    "VRT",
+    "ADBE",
+    "ASML",
+    "LITE",
+    "GE",
+    "DIS",
+    "QCOM",
+    "MA",
+    "V",
+    "HD",
+    "MRNA",
+    "TEM",
+    "LSCC",
+    "ENTG",
+    "STX",
+    "KLAC",
+    "CRM",
+    "ADSK",
+    "ACN"
+  ],
+  "avoid": [
+    {
+      "symbol": "NVDA",
+      "reason": "The Dec 7 selloff and ongoing scrutiny around its delayed quarterly filing and internal controls leave material governance and headline gap risk despite a Dec 8 premarket bounce."
+    },
+    {
+      "symbol": "TSLA",
+      "reason": "Reuters reported a further Dec 8 premarket decline after the stock fell sharply on Dec 7 following the end of SpaceX merger discussions; headline and gap risk remain elevated."
+    },
+    {
+      "symbol": "CRWD",
+      "reason": "Dec 7 fell 8.46% on approximately 13.8 million shares and closed materially below VWAP, indicating unstable short-term price action."
+    },
+    {
+      "symbol": "RBRK",
+      "reason": "Dec 7 fell 8.70% on elevated turnover and closed well below VWAP; the sharp breakdown requires a base and recovery before reconsideration."
+    },
+    {
+      "symbol": "COIN",
+      "reason": "Dec 7 rose 8.60% with a 9.95% intraday range; the outsized move and crypto sensitivity create elevated gap and execution risk."
+    },
+    {
+      "symbol": "COHR",
+      "reason": "Dec 7 rose 5.29% but traded through a 10.01% intraday range; the move is too extended and volatile to validate as a clean swing setup from one session."
+    },
+    {
+      "symbol": "AVGO",
+      "reason": "Confirmed Dec 9 after-close earnings fall immediately inside the intended holding horizon, creating material overnight gap risk."
+    },
+    {
+      "symbol": "CIEN",
+      "reason": "Confirmed Dec 10 before-open earnings fall immediately inside the intended holding horizon, creating material overnight gap risk."
+    },
+    {
+      "symbol": "COST",
+      "reason": "Officially scheduled Dec 10 earnings fall inside the intended holding horizon; avoid initiating a conventional swing position ahead of the event."
+    },
+    {
+      "symbol": "PANW",
+      "reason": "Dec 7 fell 4.04% and closed below VWAP amid technology-sector weakness; wait for relative-strength recovery."
+    }
+  ],
+  "fetched_at": "2026-12-08T14:30:12.305513+00:00"
+}
