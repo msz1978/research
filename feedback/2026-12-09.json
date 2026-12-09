@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-09",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 4,
+      "total": 80,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 0,
+      "total": 80,
+      "history_days": 14
+    },
+    {
+      "iteration": 3,
+      "matched": 4,
+      "total": 80,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 3,
+    "best_score": 0.4428
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- Low research match rate: only 4 matches out of 80 on days\u202f1 and\u202f3, none on day\u202f2.  \n- Watchlist and universe suggestions consistently include CSCO and QLYS; no diversification beyond these two tickers.  \n- No research clusters were ignored; all matched entries came from the same watchlist.  \n- Verify that the research module is correctly filtering for the 14\u2011day history window; consider expanding the universe to include additional sectors.  \n- Avoid relying solely on CSCO and QLYS; focus on sectors with higher match counts tomorrow."
+}
