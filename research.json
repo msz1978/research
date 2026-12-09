@@ -1,22 +1,43 @@
 {
-  "generated_at": "2026-12-08",
-  "watchlist": [],
-  "sector_notes": "Monday's grouped-market data showed broad weakness: SPY fell 0.51%, QQQ 0.40% and IWM 1.26%; energy (XLE -1.19%), financials (XLF -0.92%) and industrials (XLI -1.21%) underperformed, while communication services (XLC +0.42%) and gold miners (GDXJ +0.96%) were relatively resilient. Technology was mixed rather than uniformly weak (XLK -0.39%), with sharp dispersion across AI and semiconductor-linked names; Reuters reported a cautious premarket rebound on Dec 8 after the AI-led selloff. The Dec 9 FOMC decision and Dec 10 CPI create elevated event risk, so no fresh swing-long setup is promoted without multi-session trend confirmation.",
+  "generated_at": "2026-12-09",
+  "watchlist": [
+    {
+      "symbol": "QLYS",
+      "thesis": "Five-session price gain of 18.99% and a 7.83% rise on Dec 8 with turnover about 2.06 times Dec 2 volume confirm exceptional relative strength; post-quantum security demand is a catalyst, but the move is extended and needs follow-through."
+    },
+    {
+      "symbol": "PANW",
+      "thesis": "Five-session gain of 16.44%, a further 2.49% rise on Dec 8 and roughly $4.8B of dollar turnover support a strong cybersecurity trend, while valuation and crowded-theme risk favor disciplined entries."
+    },
+    {
+      "symbol": "CSCO",
+      "thesis": "Five-session gain of 15.35% and a 4.50% Dec 8 advance on about 1.93 times Dec 2 volume align with record Q1 FY2027 growth and raised guidance, supporting the AI-networking momentum thesis."
+    },
+    {
+      "symbol": "IBM",
+      "thesis": "A 13.27% five-session gain and a 6.45% Dec 8 advance on 2.22 times Dec 2 volume, closing above VWAP, show improving participation; confirmation over subsequent sessions is needed after the sharp daily expansion."
+    },
+    {
+      "symbol": "AXON",
+      "thesis": "A 11.97% five-session gain and a 3.44% Dec 8 rise on 2.34 times Dec 2 volume are supported by recent public-safety customer expansion, although the stock should hold its recent breakout area."
+    }
+  ],
+  "sector_notes": "Dec 2–8 grouped-market data show a risk-off backdrop: SPY fell 1.96%, QQQ 2.48% and IWM 2.34%; on Dec 8, breadth remained negative with 5,422 advancers versus 6,089 decliners across 12,679 symbols despite a modest index rebound. Cybersecurity and networking were a narrow countertrend leadership pocket after post-quantum security warnings, while XLK remained down 2.75% over the five sessions; healthcare, staples and communication services were relatively resilient, whereas financials, industrials, consumer discretionary and energy lagged. Keep selection selective around the Dec 9 FOMC decision and Dec 10 CPI release, and do not interpret isolated technology strength as broad risk-on confirmation.",
   "earnings_flags": [
     {
       "symbol": "AVGO",
       "date": "2026-12-09",
-      "note": "Broadcom confirmed Q4 and FY2026 results after the U.S. market close; material overnight gap risk."
+      "note": "Broadcom officially scheduled Q4 and FY2026 results after the U.S. market close; material overnight gap risk."
     },
     {
       "symbol": "CIEN",
       "date": "2026-12-10",
-      "note": "Ciena confirmed fiscal Q4 and year-end 2026 results before the U.S. market open; material gap risk."
+      "note": "Ciena officially scheduled fiscal Q4 and year-end 2026 results before the U.S. market open; material premarket gap risk."
     },
     {
       "symbol": "COST",
       "date": "2026-12-10",
-      "note": "Costco's official investor calendar lists Q1 FY2027 earnings results and call; event falls within the swing horizon."
+      "note": "Costco's official investor calendar lists Q1 FY2027 earnings results and call; material event risk within the swing horizon."
     }
   ],
   "universe_suggestions": [
@@ -94,43 +115,59 @@
   "avoid": [
     {
       "symbol": "NVDA",
-      "reason": "The Dec 7 selloff and ongoing scrutiny around its delayed quarterly filing and internal controls leave material governance and headline gap risk despite a Dec 8 premarket bounce."
+      "reason": "The stock fell 14.41% over the five sessions through Dec 8 and remains in a weak short-term price structure despite a small Dec 8 rebound."
     },
     {
-      "symbol": "TSLA",
-      "reason": "Reuters reported a further Dec 8 premarket decline after the stock fell sharply on Dec 7 following the end of SpaceX merger discussions; headline and gap risk remain elevated."
+      "symbol": "MU",
+      "reason": "The stock lost 7.56% over five sessions and fell 2.51% on Dec 8, with semiconductor momentum and price structure deteriorating."
     },
     {
-      "symbol": "CRWD",
-      "reason": "Dec 7 fell 8.46% on approximately 13.8 million shares and closed materially below VWAP, indicating unstable short-term price action."
-    },
-    {
-      "symbol": "RBRK",
-      "reason": "Dec 7 fell 8.70% on elevated turnover and closed well below VWAP; the sharp breakdown requires a base and recovery before reconsideration."
-    },
-    {
-      "symbol": "COIN",
-      "reason": "Dec 7 rose 8.60% with a 9.95% intraday range; the outsized move and crypto sensitivity create elevated gap and execution risk."
-    },
-    {
-      "symbol": "COHR",
-      "reason": "Dec 7 rose 5.29% but traded through a 10.01% intraday range; the move is too extended and volatile to validate as a clean swing setup from one session."
+      "symbol": "AMD",
+      "reason": "A 8.47% five-session decline and a further 3.30% fall on Dec 8 indicate persistent relative weakness."
     },
     {
       "symbol": "AVGO",
-      "reason": "Confirmed Dec 9 after-close earnings fall immediately inside the intended holding horizon, creating material overnight gap risk."
+      "reason": "The stock is down 8.32% over five sessions and reports Q4/FY2026 results after the Dec 9 close, creating immediate overnight gap risk."
     },
     {
       "symbol": "CIEN",
-      "reason": "Confirmed Dec 10 before-open earnings fall immediately inside the intended holding horizon, creating material overnight gap risk."
+      "reason": "The stock is down 9.47% over five sessions and reports before the Dec 10 open, creating immediate premarket gap risk."
     },
     {
       "symbol": "COST",
-      "reason": "Officially scheduled Dec 10 earnings fall inside the intended holding horizon; avoid initiating a conventional swing position ahead of the event."
+      "reason": "Q1 FY2027 earnings are scheduled for Dec 10, inside the intended holding horizon, so conventional pre-event swing entry has unfavorable gap exposure."
     },
     {
-      "symbol": "PANW",
-      "reason": "Dec 7 fell 4.04% and closed below VWAP amid technology-sector weakness; wait for relative-strength recovery."
+      "symbol": "COHR",
+      "reason": "A 11.56% five-session decline and a 4.48% Dec 8 drop show a deteriorating setup with elevated daily volatility."
+    },
+    {
+      "symbol": "VRT",
+      "reason": "The stock lost 11.88% over five sessions, with a sharp decline from its Dec 2 close and no confirmed reversal."
+    },
+    {
+      "symbol": "MSTR",
+      "reason": "A 23.31% five-session decline and elevated turnover indicate severe downside momentum and high crypto-linked gap risk."
+    },
+    {
+      "symbol": "APP",
+      "reason": "The 9.44% Dec 8 jump followed a wide intraday range and a much smaller 2.61% five-session gain; the single-session surge is not yet a clean swing setup."
+    },
+    {
+      "symbol": "TTD",
+      "reason": "The 8.40% Dec 8 advance is a sharp one-session expansion against only a 5.28% five-session gain; avoid chasing until the move consolidates."
+    },
+    {
+      "symbol": "ORCL",
+      "reason": "The stock remains down 9.34% over five sessions despite a one-day rebound, leaving the short-term trend and risk/reward unresolved."
+    },
+    {
+      "symbol": "TSM",
+      "reason": "The stock lost 8.90% over five sessions and fell 1.66% on Dec 8, reflecting continued weakness in semiconductor leadership."
+    },
+    {
+      "symbol": "LRCX",
+      "reason": "The stock declined 5.10% over five sessions and 2.70% on Dec 8, with no current evidence of a reliable trend reversal."
     }
   ]
 }
