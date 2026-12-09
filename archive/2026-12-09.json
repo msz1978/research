@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-12-09",
+  "watchlist": [
+    {
+      "symbol": "CSCO",
+      "thesis": "A 15.35% advance from Dec 2 to Dec 8, including a 4.50% gain on Dec 8 on 34.0 million shares and about $4.0 billion turnover, is confirmed by a current bullish StockLens technical reading and strong fundamentals; the nearby resistance area around $118.65 argues for waiting for a controlled entry rather than chasing."
+    },
+    {
+      "symbol": "QLYS",
+      "thesis": "The 18.99% gain from Dec 2 to Dec 8, including a 7.83% rise on Dec 8 with volume roughly 2.06 times Dec 2, is supported by a current strong StockLens technical and fundamental reading; the sharp extension and valuation premium make consolidation and risk control essential."
+    }
+  ],
+  "sector_notes": "The latest completed-session data (Dec 2\u20138) remain risk-off: SPY fell 1.96%, QQQ 2.48% and IWM 2.34%, while Dec 8 breadth was negative with 5,422 advancers versus 6,089 decliners across 12,679 symbols. Communication services, healthcare and consumer staples showed relative resilience over the six-session window, while technology, consumer discretionary, industrials and financials lagged; cybersecurity and selected networking names were a narrow countertrend pocket rather than broad technology confirmation. Keep exposure selective around the FOMC decision and press conference on Dec 9 and November CPI on Dec 10 at 8:30 a.m. ET.",
+  "earnings_flags": [
+    {
+      "symbol": "AVGO",
+      "date": "2026-12-09",
+      "note": "Broadcom officially scheduled Q4 and FY2026 results after the U.S. market close; material overnight gap risk."
+    },
+    {
+      "symbol": "ADBE",
+      "date": "2026-12-09",
+      "note": "Adobe announced Q4 and FY2026 results after the market close; material overnight gap risk."
+    },
+    {
+      "symbol": "CIEN",
+      "date": "2026-12-10",
+      "note": "Ciena officially scheduled fiscal Q4 and year-end 2026 results before the U.S. market open; material premarket gap risk."
+    },
+    {
+      "symbol": "COST",
+      "date": "2026-12-10",
+      "note": "Costco's official investor calendar lists Q1 FY2027 earnings results and call; material event risk within the swing horizon."
+    }
+  ],
+  "universe_suggestions": [
+    "MSFT",
+    "AAPL",
+    "TSLA",
+    "META",
+    "GOOGL",
+    "AMZN",
+    "SNDK",
+    "INTC",
+    "CSCO",
+    "CRWD",
+    "QLYS",
+    "REGN",
+    "QCOM",
+    "MRVL",
+    "AMAT",
+    "ASML",
+    "DELL",
+    "ORCL",
+    "PLTR",
+    "NET",
+    "DDOG",
+    "FTNT",
+    "SNOW",
+    "APP",
+    "NOW",
+    "SHOP",
+    "NFLX",
+    "DIS",
+    "RBLX",
+    "UBER",
+    "JPM",
+    "BAC",
+    "GS",
+    "C",
+    "SCHW",
+    "V",
+    "MA",
+    "WMT",
+    "KO",
+    "PG",
+    "JNJ",
+    "ABBV",
+    "MRK",
+    "LLY",
+    "UNH",
+    "XOM",
+    "CVX",
+    "CAT",
+    "GEV",
+    "UPS",
+    "T",
+    "CMCSA",
+    "GILD",
+    "GDDY",
+    "LITE",
+    "ANET",
+    "MOD",
+    "BE",
+    "GE",
+    "HD"
+  ],
+  "avoid": [
+    {
+      "symbol": "PANW",
+      "reason": "Despite a 16.44% six-session rise and strong turnover, StockLens' current composite reading is cautionary with a very weak fundamental domain, and the next overhead price level is close; the current extension does not offer a sufficiently balanced swing entry."
+    },
+    {
+      "symbol": "IBM",
+      "reason": "The 13.27% gain from Dec 2 to Dec 8 included a 6.45% single-session expansion; StockLens flags bearish fundamentals and price 18.7% above its short-term average, making immediate entry vulnerable to mean reversion."
+    },
+    {
+      "symbol": "AXON",
+      "reason": "Although price rose 11.97% from Dec 2 to Dec 8, StockLens' current composite and technical readings are cautionary/bearish, with weak trend strength and poor fundamental support."
+    },
+    {
+      "symbol": "WDC",
+      "reason": "Price fell about 7.6% from Dec 2 to Dec 8; StockLens shows a strongly bearish technical reading, weak trend structure and elevated volatility despite comparatively good fundamentals."
+    },
+    {
+      "symbol": "SN",
+      "reason": "The stock fell 3.10% on Dec 8 and ended slightly below its Dec 2 close; the latest one-day reversal conflicts with its strong nightly StockLens composite reading."
+    },
+    {
+      "symbol": "BIIB",
+      "reason": "The stock gained about 15.5% from Dec 2 to Dec 8, but the current StockLens composite and fundamental readings are weak; without a verified near-term catalyst, the move is not sufficiently validated for a swing entry."
+    },
+    {
+      "symbol": "MU",
+      "reason": "The stock fell 2.51% on Dec 8 amid broad semiconductor weakness, with no confirmed reversal signal in the latest completed session."
+    },
+    {
+      "symbol": "AMD",
+      "reason": "A 3.30% decline on Dec 8 and weakness across semiconductor peers leave the short-term momentum setup deteriorating."
+    },
+    {
+      "symbol": "TSM",
+      "reason": "The stock fell 1.66% on Dec 8 while semiconductor equipment and chip ETFs were weak, so the current sector backdrop does not confirm a long setup."
+    },
+    {
+      "symbol": "LRCX",
+      "reason": "A 2.70% decline on Dec 8 and weakness in semiconductor-related benchmarks indicate an unresolved short-term trend."
+    },
+    {
+      "symbol": "AVGO",
+      "reason": "Broadcom is scheduled to report Q4 and FY2026 results after the Dec 9 U.S. market close, creating immediate overnight gap risk."
+    },
+    {
+      "symbol": "CIEN",
+      "reason": "Ciena is scheduled to report fiscal Q4 and year-end 2026 results before the Dec 10 U.S. market open, creating immediate premarket gap risk."
+    },
+    {
+      "symbol": "COST",
+      "reason": "Costco's official investor calendar schedules Q1 FY2027 results and its earnings call for Dec 10, inside the intended swing horizon."
+    },
+    {
+      "symbol": "NVDA",
+      "reason": "The stock fell 0.70% on Dec 8 while semiconductor benchmarks remained weak; the current pre-FOMC setup lacks a confirmed short-term reversal."
+    }
+  ],
+  "fetched_at": "2026-12-09T14:30:05.593382+00:00"
+}
