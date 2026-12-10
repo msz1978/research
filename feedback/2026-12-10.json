@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-10",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 6,
+      "total": 75,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 6,
+      "total": 75,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 2,
+    "best_score": 1.1283
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- Research module matched only 6 out of 75 total inputs over the last 14 history days, indicating extremely low utilization of external suggestions against the broader opportunity set.\n- Watchlist and universe suggestions were narrowly focused on AXON, LH, and SUNB across the reported history days; expand candidate diversity beyond this three-ticker cluster.\n- Verify whether the current filtering logic is overly restrictive, given the high volume of unmatched research items (69 unmatched out of 75).\n- Monitor sector concentration risks stemming from the repeated reliance on the same limited candidate pool (AXON, LH, SUNB)."
+}
