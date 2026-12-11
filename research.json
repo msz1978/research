@@ -1,164 +1,138 @@
 {
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-11",
   "watchlist": [
     {
-      "symbol": "CSCO",
-      "thesis": "A 18.86% gain from Dec 2 to Dec 9, including a 3.04% advance on Dec 9 with about $3.48B turnover and a close above VWAP, makes Cisco the clearest liquid continuation setup; its record Q1 FY2027 results and raised full-year guidance support the AI-networking catalyst, though broad technology weakness argues against chasing."
+      "symbol": "CPRT",
+      "thesis": "Copart has advanced about 15% from Dec 3 through Dec 10 on six consecutive sessions of positive closes, with Dec 10 turnover materially above its 50-day average; the SEC-filed closure of the DOJ investigation and $1.17B of subsequent repurchases support the rebound, but weaker year-over-year gross profit, net income and EPS make this a catalyst-driven setup that needs continued price and volume confirmation."
     },
     {
-      "symbol": "AXON",
-      "thesis": "A 15.48% five-session gain and a further 3.14% rise on Dec 9, with about $809M turnover and a close above VWAP, show strong relative momentum; the Dec 3 Canadian Axon Records deployment adds a verified customer-expansion catalyst, while the move still needs sustained volume confirmation."
-    },
-    {
-      "symbol": "LH",
-      "thesis": "Labcorp's Dec 9 close was 1.41% above Dec 2 and 0.63% higher on the day, with volume 2.12 times Dec 8 and price above VWAP; the Oct 28 revenue growth, adjusted-EPS growth and raised full-year guidance provide fundamental support for a measured defensive-healthcare trend."
-    },
-    {
-      "symbol": "SUNB",
-      "thesis": "Sunbelt Rentals gained 2.66% from Dec 2 to Dec 9 and rose 1.65% on Dec 9 above VWAP after reporting record Q2 FY2027 results and raising full-year guidance; StockLens technical strength and cash-flow yield are supportive, but the reported gross-profit decline versus peers warrants smaller sizing and close monitoring."
+      "symbol": "BR",
+      "thesis": "Broadridge gained about 8.7% from Dec 3 through Dec 10, remained modestly positive during the broad Dec 10 selloff and traded above VWAP on roughly 1.45 times Dec 3 volume; its Dec 8 Investor Day and 11% recurring-revenue growth support the setup, while lower reported operating income and a weak financial-sector tape argue for selective entries."
     }
   ],
-  "sector_notes": "Dec 9 breadth improved to 7,705 advancers versus 4,448 decliners across 12,483 symbols, but the Dec 2–9 index trend remained negative: SPY fell 1.91%, QQQ 1.89% and IWM 1.64%. Software (IGV), communication services (XLC) and materials (XLB) were modestly positive over the same window, while semiconductors (SMH), consumer discretionary (XLY) and technology (XLK) lagged; leadership remains selective rather than broad-based. The Fed raised rates by 25 basis points on Dec 9, and the November CPI release arrived on Dec 10 before the cash open, leaving macro-driven volatility and post-release price confirmation as immediate risks.",
-  "earnings_flags": [
-    {
-      "symbol": "COST",
-      "date": "2026-12-10",
-      "note": "Costco's official investor calendar schedules Q1 FY2027 earnings results and the earnings call for Dec 10; the event falls inside the swing horizon and creates material gap risk."
-    }
-  ],
+  "sector_notes": "The market regime has shifted sharply risk-off: Massive grouped data show SPY down about 4.8% and QQQ about 5.1% from Dec 3 to Dec 10, while 1,077 advancers versus 4,455 decliners were recorded among U.S. names above $1 with more than 100,000 shares traded on Dec 10. Technology, materials and industrials were the weakest groups in Thursday's broad selloff; consumer staples, communication services and energy held up relatively better but still declined. The few candidates retaining positive multi-session momentum are isolated relative-strength exceptions rather than evidence of a broad sector uptrend, so breadth and post-CPI/Fed price action should dominate selection.",
+  "earnings_flags": [],
   "universe_suggestions": [
-    "AAPL",
-    "ABBV",
-    "ADBE",
-    "AMD",
-    "AMZN",
-    "APP",
-    "AVGO",
-    "AXON",
-    "BAC",
-    "BIIB",
-    "CAT",
-    "CHWY",
-    "COST",
-    "CRM",
-    "CRWD",
-    "CSCO",
-    "CVX",
-    "DE",
-    "DIS",
-    "FTNT",
-    "GE",
-    "GOOGL",
-    "HD",
-    "IBM",
-    "INTC",
-    "JNJ",
-    "JPM",
-    "KO",
-    "LH",
-    "LLY",
-    "LMT",
-    "LOW",
-    "MA",
-    "MCD",
-    "META",
-    "MRK",
-    "MSFT",
-    "MU",
-    "NET",
-    "NFLX",
-    "NKE",
-    "NOW",
     "NVDA",
-    "ORCL",
-    "PANW",
-    "PEP",
-    "PG",
-    "PLTR",
-    "QCOM",
-    "QLYS",
-    "RBLX",
-    "RTX",
-    "SHOP",
-    "SUNB",
-    "T",
-    "TMUS",
+    "MU",
+    "AVGO",
+    "AAPL",
+    "MSFT",
+    "TSLA",
+    "AMD",
+    "META",
+    "GOOGL",
+    "AMZN",
+    "SNDK",
     "TSM",
-    "UBER",
+    "GOOG",
+    "INTC",
+    "LLY",
+    "ORCL",
+    "PLTR",
+    "CSCO",
+    "ADBE",
+    "MRVL",
+    "PANW",
+    "ASML",
+    "COST",
+    "AMAT",
+    "BRK.B",
+    "GEV",
+    "JPM",
+    "APP",
+    "LRCX",
+    "CAT",
     "UNH",
-    "V",
-    "VIK",
-    "VZ",
-    "WDC",
+    "IBM",
     "WMT",
+    "BAC",
+    "MSTR",
+    "DELL",
+    "NBIS",
+    "CRWD",
+    "NFLX",
+    "JNJ",
+    "V",
+    "STX",
+    "NET",
+    "LITE",
+    "CRM",
+    "SNOW",
+    "ABBV",
+    "TXN",
     "XOM",
-    "YUM",
-    "ZS"
+    "KO",
+    "DIS",
+    "CVX",
+    "KLAC",
+    "NOW",
+    "COHR"
   ],
   "avoid": [
     {
-      "symbol": "FTNT",
-      "reason": "Despite an 18.92% gain from Dec 2 to Dec 9, the stock fell 4.74% on Dec 9, traded only about 56% of the prior session's volume and closed below VWAP, indicating a sharp loss of short-term control."
+      "symbol": "CIEN",
+      "reason": "The stock fell about 20.4% from Dec 3 to Dec 10, declined again on Dec 10 and closed below VWAP, leaving a sharply deteriorating post-earnings structure."
     },
     {
-      "symbol": "QLYS",
-      "reason": "The stock remains up 14.61% over five sessions but fell 3.68% on Dec 9 and closed below VWAP on lower volume, so the recent advance is not currently producing a clean continuation entry."
-    },
-    {
-      "symbol": "PANW",
-      "reason": "A 12.68% five-session gain is offset by a 3.23% Dec 9 decline and a close below VWAP; the cybersecurity theme remains crowded and needs a fresh stabilization signal."
-    },
-    {
-      "symbol": "IBM",
-      "reason": "Although still 12.24% above its Dec 2 close, IBM fell 0.91% on Dec 9, traded below VWAP and on lower volume than Dec 8, weakening confirmation after the recent expansion."
-    },
-    {
-      "symbol": "ZS",
-      "reason": "Zscaler's 3.82% five-session gain is undermined by a 4.28% Dec 9 decline and a close below VWAP; current StockLens composite assessment is cautionary."
-    },
-    {
-      "symbol": "BIIB",
-      "reason": "The 16.36% five-session rise is not supported by StockLens' weak current composite and fundamental readings, leaving the rally without sufficient quality confirmation."
-    },
-    {
-      "symbol": "NVDA",
-      "reason": "The stock fell 12.46% from Dec 2 to Dec 9 despite a one-day rebound, while semiconductor ETF SMH lost 4.32% over the same period."
+      "symbol": "VRT",
+      "reason": "A roughly 17.1% six-session decline, another 5.5% fall on Dec 10 and a close well below VWAP show persistent weakness in data-center infrastructure."
     },
     {
       "symbol": "AMD",
-      "reason": "A 4.35% five-session decline and a weak semiconductor-sector backdrop leave the short-term trend vulnerable despite a Dec 9 rebound."
+      "reason": "The stock lost about 16.9% from Dec 3 to Dec 10, fell another 5.2% on Dec 10 and closed materially below VWAP amid semiconductor-sector weakness."
+    },
+    {
+      "symbol": "NVDA",
+      "reason": "A roughly 16.6% six-session decline and a further 4.0% loss on Dec 10 leave the short-term trend weak despite very high liquidity."
+    },
+    {
+      "symbol": "TSM",
+      "reason": "The stock declined about 13.8% from Dec 3 to Dec 10 and finished below VWAP as semiconductor leadership weakened."
+    },
+    {
+      "symbol": "CRWD",
+      "reason": "A roughly 13.6% six-session loss, a further 4.7% decline on Dec 10 and a close below VWAP indicate deteriorating momentum."
+    },
+    {
+      "symbol": "NET",
+      "reason": "The stock lost about 11.5% over the six sessions and fell 7.1% on Dec 10, closing well below VWAP with elevated downside momentum."
+    },
+    {
+      "symbol": "COHR",
+      "reason": "A roughly 11.4% six-session decline and a close materially below VWAP show continued weakness in optical and AI-infrastructure suppliers."
+    },
+    {
+      "symbol": "ORCL",
+      "reason": "The stock declined about 10.2% from Dec 3 to Dec 10 and remained below VWAP, with AI infrastructure financing and cash-flow concerns weighing on the broader theme."
+    },
+    {
+      "symbol": "MSTR",
+      "reason": "A roughly 9.3% six-session decline and another 5.0% fall on Dec 10 leave high crypto-linked volatility and downside momentum unsuitable for a fresh long setup."
+    },
+    {
+      "symbol": "SUNB",
+      "reason": "The stock fell about 7.5% from Dec 3 to Dec 10, dropped 6.7% on Dec 10 and closed below VWAP, invalidating the prior short-term momentum thesis."
+    },
+    {
+      "symbol": "MU",
+      "reason": "The stock lost about 6.7% over six sessions and fell 2.2% on Dec 10, with the close substantially below VWAP despite exceptionally high turnover."
+    },
+    {
+      "symbol": "QLYS",
+      "reason": "A roughly 6.3% six-session decline, a 7.7% Dec 10 drop and a close below VWAP reverse the recent cybersecurity momentum setup."
     },
     {
       "symbol": "AVGO",
-      "reason": "The stock remained 7.05% below its Dec 2 close despite a Dec 9 rebound; the earnings release after the Dec 9 close also creates fresh post-event price-discovery risk."
+      "reason": "Despite strong reported results, the stock remained about 6.2% below its Dec 3 close and finished Dec 10 below VWAP, so the earnings reaction has not yet established a durable swing entry."
     },
     {
-      "symbol": "CIEN",
-      "reason": "Ciena fell 9.30% from Dec 2 to Dec 9; its Dec 10 premarket results have now been released, so the stock needs a new post-earnings base before a swing entry."
+      "symbol": "MSFT",
+      "reason": "The stock declined about 5.5% over six sessions, fell another 2.5% on Dec 10 and closed below VWAP amid renewed scrutiny of hyperscaler AI capital spending."
     },
     {
-      "symbol": "COST",
-      "reason": "Q1 FY2027 results and the earnings call are scheduled for Dec 10, creating immediate event and gap risk inside the intended holding period."
-    },
-    {
-      "symbol": "WDC",
-      "reason": "The stock lost 2.50% from Dec 2 to Dec 9 despite a strong Dec 9 rebound, leaving the multi-session trend below the prior reference close."
-    },
-    {
-      "symbol": "APP",
-      "reason": "The stock's 3.46% five-session gain is accompanied by Dec 9 volume below half of Dec 8 volume, so current participation does not confirm a durable momentum setup."
-    },
-    {
-      "symbol": "CHWY",
-      "reason": "A 33.23% five-session gain and 28.25% single-session jump create substantial chase and gap risk; wait for consolidation and repeatable liquidity before reconsideration."
-    },
-    {
-      "symbol": "AVAV",
-      "reason": "A 35.04% five-session gain, including a 33.84% single-session surge, is an excessively extended event-driven move for a controlled swing entry."
-    },
-    {
-      "symbol": "MOD",
-      "reason": "A 75.44% five-session increase and 22.70% single-session jump are extreme price expansion rather than a sufficiently established, low-gap-risk swing structure."
+      "symbol": "PANW",
+      "reason": "The stock lost about 4.9% over six sessions and closed below VWAP, showing that the cybersecurity theme has not insulated it from the current risk-off tape."
     }
   ]
 }
