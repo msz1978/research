@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-11",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 0,
+      "total": 61,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 1,
+    "best_score": 1.1282
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- Research module matched 0 out of 61 candidates over 14 history days, indicating a complete disconnect between generated candidates and the execution universe; verify asset identifier formatting and screening filters tomorrow.\n- Ignored-research cluster represents 100% of candidate output (61 unmatched items); inspect sector tags and screening criteria to ensure alignment with active trading universe.\n- Avoid deploying unverified candidate pools until match rates improve above zero to prevent wasted computational overhead."
+}
