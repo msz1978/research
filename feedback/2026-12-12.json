@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-12",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 0,
+      "total": 61,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 1,
+    "best_score": 1.1282
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- The research module produced **0 matches out of 61 candidates** over the past 14\u202fdays, indicating a complete lack of alignment between research signals and the bot\u2019s selections.  \n- This zero\u2011match rate suggests many potentially viable research clusters were **ignored**; verify whether the filtering thresholds are too restrictive.  \n- With no research\u2011driven picks, the bot may be over\u2011exposed to sectors that lack recent analyst coverage\u2014consider flagging sectors with **low research activity** for additional scrutiny.  \n- Tomorrow\u2019s selection filter should include a **minimum research\u2011match threshold** (e.g., \u2265\u202f5\u202f% of candidates) to ensure at least some external validation is incorporated."
+}
