@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-12",
+  "watchlist": [],
+  "sector_notes": "The Friday rebound was narrow against a weak week: Massive daily aggregates show SPY down 3.13%, QQQ down 2.11% and IWM down 4.55% from Dec 4 to Dec 11, while Dec 11 breadth among U.S. listings priced at least $1 with at least 100,000 shares traded was 2,594 advancers versus 2,964 decliners. Communication Services was the clearest relative-strength sector, with XLC up 2.73% over the six sessions; Energy and Utilities were weakest, down 6.50% and 5.85%, respectively, while the Friday technology rebound followed a sharp prior-session liquidation. The market remains selective/risk-off rather than a confirmed broad momentum environment, and Friday's gains should be treated as an initial stabilization attempt until breadth and multi-session follow-through improve.",
+  "earnings_flags": [],
+  "universe_suggestions": [
+    "AAPL",
+    "MSFT",
+    "GOOG",
+    "NVDA",
+    "AMZN",
+    "META",
+    "TSM",
+    "AVGO",
+    "TSLA",
+    "LLY",
+    "BRK-B",
+    "WMT",
+    "MU",
+    "JPM",
+    "V",
+    "AMD",
+    "XOM",
+    "JNJ",
+    "MA",
+    "ABBV",
+    "COST",
+    "CSCO",
+    "PLTR",
+    "KO",
+    "PG",
+    "CVX",
+    "PANW",
+    "GE",
+    "HD",
+    "MRK",
+    "BAC",
+    "UNH",
+    "ORCL",
+    "INTC",
+    "PM",
+    "RTX",
+    "IBM",
+    "MS",
+    "AMGN",
+    "NFLX",
+    "TXN",
+    "TMO",
+    "AMAT",
+    "CAT",
+    "ANET",
+    "CRWD",
+    "LIN",
+    "GS",
+    "LRCX",
+    "WFC"
+  ],
+  "avoid": [
+    {
+      "symbol": "DIS",
+      "reason": "Despite a high current StockLens technical reading, the Dec 11 close of $131.70 remained below its $132.42 VWAP and below the Dec 10 close, so the latest session did not confirm the apparent technical strength."
+    },
+    {
+      "symbol": "REGN",
+      "reason": "The Dec 11 close of $1,041.10 remained below its $1,044.95 VWAP and only modestly recovered from Dec 10; the available fresh price window does not establish a sufficiently strong swing entry."
+    },
+    {
+      "symbol": "CMG",
+      "reason": "The stock gained on Dec 11 but closed at $40.01 below its $40.36 VWAP, leaving the rebound without intraday volume-weighted confirmation."
+    },
+    {
+      "symbol": "VIK",
+      "reason": "The Dec 11 close of $101.30 remained below its $101.94 VWAP after a weak Dec 10 session; the two-session recovery is not yet convincing."
+    },
+    {
+      "symbol": "YUM",
+      "reason": "The Dec 11 close of $169.13 remained below its $169.65 VWAP and the move from Dec 10 was modest, providing insufficient evidence of renewed momentum."
+    },
+    {
+      "symbol": "BIIB",
+      "reason": "The Dec 11 close of $301.84 remained below its $303.08 VWAP and did not materially improve on the prior session; no clean volume-confirmed continuation is established."
+    },
+    {
+      "symbol": "LH",
+      "reason": "The Dec 11 close of $377.94 was below its $379.22 VWAP and essentially unchanged from Dec 10, so the high StockLens technical reading lacks a fresh price confirmation."
+    },
+    {
+      "symbol": "WTW",
+      "reason": "The Dec 11 close of $350.25 remained below its $350.69 VWAP after a weak Dec 10 session; current data does not show enough upside follow-through for a swing entry."
+    },
+    {
+      "symbol": "FTNT",
+      "reason": "The stock rebounded on Dec 11 but closed at $173.11 below its $176.04 VWAP after a sharp Dec 10 decline, leaving a weak short-term recovery structure."
+    },
+    {
+      "symbol": "CPRT",
+      "reason": "The Dec 11 close of $32.02 remained below its $32.21 VWAP and was only marginally above Dec 10, so the prior thesis is not confirmed by the latest session."
+    },
+    {
+      "symbol": "BR",
+      "reason": "The Dec 11 close of $196.97 remained below its $197.63 VWAP despite a positive day, and the available fresh data does not yet confirm sustained momentum."
+    }
+  ],
+  "fetched_at": "2026-12-12T14:30:12.065673+00:00"
+}
