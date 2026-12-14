@@ -18,5 +18,5 @@
     "max_drawdown": 2.3871178211559907,
     "win_rate": 0.4
   },
-  "observer_notes": "- Research module matched 0 out of 61 candidates over 14 history days, indicating a complete disconnect between generated candidates and executed signals; verify why candidate filtering or matching logic yielded zero utilization.\n- Investigate whether the candidate generation feed is referencing stale tickers, invalid formats, or overly restrictive screening criteria that prevent any matches.\n- Shift focus toward diagnosing the upstream ingestion pipeline to ensure incoming anomalies and sectors are actually parseable by the bot."
+  "observer_notes": "- Research module matched 0 out of 61 candidates over 14 history days, indicating a complete disconnect between generated candidates and executed trades.\n- Verify why the candidate matching filter yielded zero utilization across the entire historical window.\n- Investigate whether the candidate generation feed is outputting unsupported tickers or failing validation checks entirely."
 }
