@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-16",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 0,
+      "total": 61,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 0,
+      "total": 61,
+      "history_days": 14
+    },
+    {
+      "iteration": 3,
+      "matched": 0,
+      "total": 61,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 3,
+    "best_score": 0.443
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- Research module usage shows 0 matches out of 61 total across all three history records (14 days), indicating a complete disconnect between external candidates and executed strategies.\n- Evaluate why none of the 61 total candidates matched execution criteria over the 14-day history window to prevent systematic filtering of all external research.\n- Verify candidate selection parameters and sector filters tomorrow to ensure the module is capable of producing actionable signals rather than zero matches."
+}
