@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-17",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 0,
+      "total": 61,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 0,
+      "total": 61,
+      "history_days": 14
+    },
+    {
+      "iteration": 3,
+      "matched": 0,
+      "total": 61,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 3,
+    "best_score": 0.4445
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- Research module matched 0 out of 61 items across all three history tracking sets (14 days), indicating a complete disconnect between research inputs and actual candidate selection.\n- Zero matched research items mean external inputs are entirely ignored or filtered out before candidate selection; review ingestion filters and keyword/ticker matching logic immediately.\n- With zero research integration and no worst open or closed positions reported, sector/candidate risk assessment relies solely on internal defaults rather than external anomaly detection.\n- Verify whether the research data feed is actively returning valid tickers or if parsing is dropping all incoming items prior to tomorrow's selection phase."
+}
