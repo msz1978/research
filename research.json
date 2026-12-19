@@ -1,104 +1,107 @@
 {
-  "generated_at": "2026-12-12",
-  "watchlist": [],
-  "sector_notes": "The Friday rebound was narrow against a weak week: Massive daily aggregates show SPY down 3.13%, QQQ down 2.11% and IWM down 4.55% from Dec 4 to Dec 11, while Dec 11 breadth among U.S. listings priced at least $1 with at least 100,000 shares traded was 2,594 advancers versus 2,964 decliners. Communication Services was the clearest relative-strength sector, with XLC up 2.73% over the six sessions; Energy and Utilities were weakest, down 6.50% and 5.85%, respectively, while the Friday technology rebound followed a sharp prior-session liquidation. The market remains selective/risk-off rather than a confirmed broad momentum environment, and Friday's gains should be treated as an initial stabilization attempt until breadth and multi-session follow-through improve.",
-  "earnings_flags": [],
+  "generated_at": "2026-12-19",
+  "watchlist": [
+    {
+      "symbol": "ANET",
+      "thesis": "Five-session appreciation of 19.33%, four consecutive gains and a Dec 18 close at a fresh 52-week high with 1.64x the prior session's volume support an AI-networking breakout, while the sharp extension argues for a controlled entry."
+    },
+    {
+      "symbol": "PLTR",
+      "thesis": "A 13.59% five-session advance, 4.86% Dec 18 gain and 2.08x prior-session volume coincide with recent Agent SDK availability and expanding public-sector demand, although the move is extended and positioning risk remains elevated."
+    },
+    {
+      "symbol": "CSCO",
+      "thesis": "An 11.39% five-session gain and 4.59% Dec 18 rise on 1.86x prior-session volume align with Cisco's announced enterprise-network refresh opportunity and strong Q1 FY2027 results, with follow-through needed after the sharp rebound."
+    },
+    {
+      "symbol": "TXN",
+      "thesis": "An 8.72% five-session advance and 3.10% Dec 18 gain on 3.58x prior-session volume show strong participation in the semiconductor rebound, but the recent sector volatility makes continuation confirmation important."
+    },
+    {
+      "symbol": "NUE",
+      "thesis": "A 6.07% five-session gain and 5.10% Dec 18 advance on 1.77x prior-session volume are supported by management's constructive Q4 outlook and demand expectations for 2027, with the Jan 27 earnings release as a later-horizon event risk."
+    }
+  ],
+  "sector_notes": "The rebound broadened through Dec 18, but leadership remained concentrated in technology: XLK gained 7.82% from Dec 11 to Dec 18, versus 3.13% for SPY, 5.83% for QQQ and 1.35% for IWM. Communication services and energy also advanced over the period, while healthcare and materials lagged; Friday's broad one-day advance does not yet erase the relative weakness in those groups. Prefer liquid leaders with multi-session follow-through and avoid chasing sharp single-session extensions in the holiday-shortened week.",
+  "earnings_flags": [
+    {
+      "symbol": "NUE",
+      "date": "2027-01-27",
+      "note": "Nucor officially scheduled its Q4 2026 earnings release after the U.S. market close on January 27, 2027, with the conference call on January 28; the event is outside the usual 14-day holding window but relevant to the broader research horizon."
+    }
+  ],
   "universe_suggestions": [
     "AAPL",
     "MSFT",
-    "GOOG",
     "NVDA",
     "AMZN",
-    "META",
-    "TSM",
-    "AVGO",
     "TSLA",
-    "LLY",
-    "BRK-B",
-    "WMT",
-    "MU",
-    "JPM",
-    "V",
     "AMD",
-    "XOM",
-    "JNJ",
-    "MA",
-    "ABBV",
-    "COST",
+    "GOOGL",
+    "GOOG",
+    "META",
+    "AVGO",
     "CSCO",
-    "PLTR",
-    "KO",
-    "PG",
-    "CVX",
-    "PANW",
-    "GE",
-    "HD",
-    "MRK",
-    "BAC",
-    "UNH",
-    "ORCL",
-    "INTC",
-    "PM",
-    "RTX",
-    "IBM",
-    "MS",
-    "AMGN",
-    "NFLX",
     "TXN",
-    "TMO",
-    "AMAT",
-    "CAT",
-    "ANET",
+    "WMT",
+    "LLY",
     "CRWD",
-    "LIN",
-    "GS",
-    "LRCX",
-    "WFC"
+    "V",
+    "MA",
+    "XOM",
+    "NFLX",
+    "ORCL",
+    "MRNA",
+    "AMAT",
+    "IBM",
+    "WDC",
+    "TSM",
+    "MRVL",
+    "INTC",
+    "PANW",
+    "PLTR",
+    "NUE",
+    "FTNT",
+    "ANET",
+    "JPM",
+    "BAC",
+    "CVX",
+    "JNJ",
+    "KO",
+    "COST",
+    "CAT",
+    "GE",
+    "GEV",
+    "ABBV",
+    "QCOM",
+    "DELL",
+    "ASML",
+    "KLAC",
+    "GILD",
+    "UNH",
+    "HD",
+    "DIS"
   ],
   "avoid": [
     {
-      "symbol": "DIS",
-      "reason": "Despite a high current StockLens technical reading, the Dec 11 close of $131.70 remained below its $132.42 VWAP and below the Dec 10 close, so the latest session did not confirm the apparent technical strength."
+      "symbol": "FTNT",
+      "reason": "Despite a 9.65% five-session gain, the Dec 18 close finished below VWAP after a 5.76% session surge on 4.23x the prior session's volume, leaving a high-volatility breakout that needs confirmation."
+    },
+    {
+      "symbol": "PANW",
+      "reason": "The stock gained 10.83% over five sessions but closed Dec 18 below VWAP after a sharp 4.61% session advance, so the latest close did not confirm the full intraday strength."
+    },
+    {
+      "symbol": "BSX",
+      "reason": "The stock declined 1.53% over five sessions and fell another 0.73% on Dec 18 while closing below VWAP, indicating weak relative momentum despite a high StockLens composite reading."
+    },
+    {
+      "symbol": "ABNB",
+      "reason": "A 2.76% five-session decline leaves the stock lagging the broad market rebound; the modest Dec 18 rise does not yet establish a renewed swing trend."
     },
     {
       "symbol": "REGN",
-      "reason": "The Dec 11 close of $1,041.10 remained below its $1,044.95 VWAP and only modestly recovered from Dec 10; the available fresh price window does not establish a sufficiently strong swing entry."
-    },
-    {
-      "symbol": "CMG",
-      "reason": "The stock gained on Dec 11 but closed at $40.01 below its $40.36 VWAP, leaving the rebound without intraday volume-weighted confirmation."
-    },
-    {
-      "symbol": "VIK",
-      "reason": "The Dec 11 close of $101.30 remained below its $101.94 VWAP after a weak Dec 10 session; the two-session recovery is not yet convincing."
-    },
-    {
-      "symbol": "YUM",
-      "reason": "The Dec 11 close of $169.13 remained below its $169.65 VWAP and the move from Dec 10 was modest, providing insufficient evidence of renewed momentum."
-    },
-    {
-      "symbol": "BIIB",
-      "reason": "The Dec 11 close of $301.84 remained below its $303.08 VWAP and did not materially improve on the prior session; no clean volume-confirmed continuation is established."
-    },
-    {
-      "symbol": "LH",
-      "reason": "The Dec 11 close of $377.94 was below its $379.22 VWAP and essentially unchanged from Dec 10, so the high StockLens technical reading lacks a fresh price confirmation."
-    },
-    {
-      "symbol": "WTW",
-      "reason": "The Dec 11 close of $350.25 remained below its $350.69 VWAP after a weak Dec 10 session; current data does not show enough upside follow-through for a swing entry."
-    },
-    {
-      "symbol": "FTNT",
-      "reason": "The stock rebounded on Dec 11 but closed at $173.11 below its $176.04 VWAP after a sharp Dec 10 decline, leaving a weak short-term recovery structure."
-    },
-    {
-      "symbol": "CPRT",
-      "reason": "The Dec 11 close of $32.02 remained below its $32.21 VWAP and was only marginally above Dec 10, so the prior thesis is not confirmed by the latest session."
-    },
-    {
-      "symbol": "BR",
-      "reason": "The Dec 11 close of $196.97 remained below its $197.63 VWAP despite a positive day, and the available fresh data does not yet confirm sustained momentum."
+      "reason": "A 1.08% five-session decline and only a 0.60% Dec 18 gain show limited participation in the broader rebound, with no clear momentum advantage for a swing entry."
     }
   ]
 }
