@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-20",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 0,
+      "total": 59,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 0,
+      "total": 59,
+      "history_days": 14
+    },
+    {
+      "iteration": 3,
+      "matched": 11,
+      "total": 59,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 3,
+    "best_score": 1.0063
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- The research module matched 0 of 59 candidates in the first two 14\u2011day windows, indicating a large ignored\u2011research cluster that should be examined for relevance or filtering criteria.  \n- In the most recent window it matched only 11 of 59 candidates, despite a watchlist of five tickers (ANET, CSCO, NUE, PLTR, TXN); verify why the remaining 48 candidates were excluded.  \n- The only earnings\u2011related flag raised was for NUE; this sector (basic materials/mining) may need extra earnings\u2011impact screening before inclusion.  \n- The watchlist is heavily weighted toward networking and semiconductor names (ANET, CSCO, TXN) and a data\u2011analytics firm (PLTR); consider diversifying sector focus or confirming that sector\u2011specific macro risks are within acceptable bounds.  \n- For tomorrow\u2019s selection, filter out any candidates with pending earnings releases similar to NUE\u2019s flag and re\u2011evaluate the relevance of the 48 unmatched symbols."
+}
