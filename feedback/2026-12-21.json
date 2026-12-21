@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-21",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 3,
+      "total": 59,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 0,
+      "total": 59,
+      "history_days": 14
+    },
+    {
+      "iteration": 3,
+      "matched": 0,
+      "total": 59,
+      "history_days": 14
+    },
+    {
+      "iteration": 4,
+      "matched": 0,
+      "total": 59,
+      "history_days": 14
+    },
+    {
+      "iteration": 5,
+      "matched": 0,
+      "total": 59,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 5,
+    "best_score": 1.0036
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- Research module matched only 3 out of 59 candidates for NUE; all other queries returned 0 matches.  \n- Scores show two high values (1.0016, 1.0036) for the first two research calls, but the remaining three scores are below 1 (0.4459, 0.3496, 0.4459), indicating inconsistent relevance.  \n- No worst open or closed positions were flagged, suggesting the research filters may be too permissive or not aligned with the bot\u2019s trade criteria.  \n- Verify that the watchlist, earnings flags, and universe suggestions are correctly configured; consider expanding or refining the candidate pool to increase matched counts.  \n- Focus on sectors where the research module consistently returns matches; currently only NUE is highlighted, so broaden sector coverage."
+}
