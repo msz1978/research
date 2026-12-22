@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-22",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 4,
+      "total": 59,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 0,
+      "total": 59,
+      "history_days": 14
+    },
+    {
+      "iteration": 3,
+      "matched": 0,
+      "total": 59,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 3,
+    "best_score": 1.0033
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- Anomaly: Only 4 matches out of 59 candidates in the first research usage; the other two calls returned 0 matches, indicating a low match rate or mismatch between research criteria and the universe.  \n- Ignored research clusters: The two zero\u2011match calls suggest that entire clusters may be filtered out; review the filter thresholds or cluster definitions.  \n- Sector/candidate risks: Watchlist and universe suggestions focus on ANET and PLTR, both technology\u2011sector stocks; verify that sector exposure aligns with risk appetite.  \n- Verification tomorrow: Re\u2011evaluate the matching logic for the two zero\u2011match calls; ensure that the universe size (59) and history window (14 days) are appropriate.  \n- Avoid flags: If the bot continues to return zero matches, consider relaxing the match criteria or expanding the universe to capture more candidates."
+}
