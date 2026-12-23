@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-23",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 0,
+      "total": 59,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 0,
+      "total": 59,
+      "history_days": 14
+    },
+    {
+      "iteration": 3,
+      "matched": 8,
+      "total": 59,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 3,
+    "best_score": 1.0011
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- The research module matched only\u202f8\u202fout of\u202f59\u202fcandidates on the most recent day, while the prior two days had\u202f0\u202fmatches \u2013 a clear anomaly indicating that most research signals are being ignored.  \n- All suggested tickers (ANET, CSCO, PLTR, TXN) belong to the technology/communication hardware sector, creating a sector concentration risk that should be flagged for diversification.  \n- The low match\u2011rate suggests a possible mismatch between the research filter criteria and the bot\u2019s selection engine; verify that the \u201cmatched\u201d flag logic aligns with the intended candidate scoring thresholds.  \n- Review the 51\u202funmatched research entries for systematic patterns (e.g., low\u2011volume stocks, extreme valuation metrics) that may be unnecessarily filtered out."
+}
