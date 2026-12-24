@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-24",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 0,
+      "total": 59,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 0,
+      "total": 59,
+      "history_days": 14
+    },
+    {
+      "iteration": 3,
+      "matched": 0,
+      "total": 59,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 3,
+    "best_score": 0.6796
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- Research module matched 0 out of 59 total research items across all 14-day history periods, indicating a complete disconnect between external research suggestions and executed candidates.\n- Verify why the candidate selection process is failing to utilize any of the 59 available research items.\n- Focus tomorrow's candidate screening on filtering out whatever criteria is currently blocking all external research matches."
+}
