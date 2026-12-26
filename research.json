@@ -1,107 +1,156 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-26",
   "watchlist": [
     {
-      "symbol": "ANET",
-      "thesis": "Five-session appreciation of 19.33%, four consecutive gains and a Dec 18 close at a fresh 52-week high with 1.64x the prior session's volume support an AI-networking breakout, while the sharp extension argues for a controlled entry."
+      "symbol": "FTNT",
+      "thesis": "A 6.49% advance from Dec 18 to Dec 24, a current bullish StockLens technical reading and cybersecurity demand tied to AI-driven threats support continuation, but premium valuation and a Dec 24 close slightly below VWAP argue against chasing."
     },
     {
-      "symbol": "PLTR",
-      "thesis": "A 13.59% five-session advance, 4.86% Dec 18 gain and 2.08x prior-session volume coincide with recent Agent SDK availability and expanding public-sector demand, although the move is extended and positioning risk remains elevated."
+      "symbol": "DIS",
+      "thesis": "A 5.54% four-session gain, strongly bullish trend structure with ADX 41.4 and a close above VWAP support continuation, although below-peer free-cash-flow growth remains a fundamental counterweight."
+    },
+    {
+      "symbol": "UPS",
+      "thesis": "A 4.76% four-session rise, an 18.2-percentage-point 10-week industry relative-strength lead and bullish technical and macro readings support the logistics rebound, while leverage and a close near VWAP warrant controlled entries."
+    },
+    {
+      "symbol": "PYPL",
+      "thesis": "A 3.25% four-session gain and a 5.3-percentage-point 10-week industry relative-strength lead support a recovery setup, but 4.4% revenue growth trails peers and the Dec 24 close slipped just below VWAP."
     },
     {
       "symbol": "CSCO",
-      "thesis": "An 11.39% five-session gain and 4.59% Dec 18 rise on 1.86x prior-session volume align with Cisco's announced enterprise-network refresh opportunity and strong Q1 FY2027 results, with follow-through needed after the sharp rebound."
-    },
-    {
-      "symbol": "TXN",
-      "thesis": "An 8.72% five-session advance and 3.10% Dec 18 gain on 3.58x prior-session volume show strong participation in the semiconductor rebound, but the recent sector volatility makes continuation confirmation important."
-    },
-    {
-      "symbol": "NUE",
-      "thesis": "A 6.07% five-session gain and 5.10% Dec 18 advance on 1.77x prior-session volume are supported by management's constructive Q4 outlook and demand expectations for 2027, with the Jan 27 earnings release as a later-horizon event risk."
+      "thesis": "A 1.73% four-session gain, a 32.2-percentage-point 10-week industry relative-strength lead, bullish technical and macro readings and a Dec 24 52-week high support the networking trend, though follow-through is needed after the holiday-shortened session."
     }
   ],
-  "sector_notes": "The rebound broadened through Dec 18, but leadership remained concentrated in technology: XLK gained 7.82% from Dec 11 to Dec 18, versus 3.13% for SPY, 5.83% for QQQ and 1.35% for IWM. Communication services and energy also advanced over the period, while healthcare and materials lagged; Friday's broad one-day advance does not yet erase the relative weakness in those groups. Prefer liquid leaders with multi-session follow-through and avoid chasing sharp single-session extensions in the holiday-shortened week.",
+  "sector_notes": "Risk appetite improved into the holiday: on Dec 24 the S&P 500 rose 0.71%, all 11 sectors advanced and breadth across 12,464 U.S. stocks favored advancers (7,164 versus 3,939 decliners). From Dec 18 to Dec 24, communication services, aerospace and defense, energy and industrials led, while technology was slightly negative and semiconductors materially lagged (SMH -4.67%), so the megacap rebound should not be mistaken for a broad chip recovery. The Christmas Eve session was shortened and turnover was unusually light; FOMC minutes on Dec 30, ISM manufacturing on Jan 5 and payrolls on Jan 8 are near-term event risks.",
   "earnings_flags": [
     {
-      "symbol": "NUE",
-      "date": "2027-01-27",
-      "note": "Nucor officially scheduled its Q4 2026 earnings release after the U.S. market close on January 27, 2027, with the conference call on January 28; the event is outside the usual 14-day holding window but relevant to the broader research horizon."
+      "symbol": "UPS",
+      "date": "2027-01-26",
+      "note": "UPS's official investor-relations calendar confirms its Q4 2026 earnings conference call for Jan 26, 2027 at 8:30 a.m. ET; this is beyond the usual 14-day holding window but relevant to any extended hold."
+    },
+    {
+      "symbol": "PYPL",
+      "date": "2027-02-02",
+      "note": "PayPal's official investor-relations events page confirms its Q4 2026 earnings call for Feb 2, 2027 at 8:00 a.m. ET; this is beyond the usual 14-day holding window but relevant to any extended hold."
     }
   ],
   "universe_suggestions": [
-    "AAPL",
-    "MSFT",
     "NVDA",
+    "SNDK",
+    "INTC",
+    "MSTR",
+    "CRWV",
+    "SOFI",
+    "F",
+    "NFLX",
+    "RIVN",
+    "MU",
+    "HOOD",
+    "SMCI",
+    "RKT",
+    "WMT",
+    "BAC",
+    "SKYD",
     "AMZN",
     "TSLA",
-    "AMD",
+    "PCG",
     "GOOGL",
-    "GOOG",
-    "META",
+    "T",
+    "AAPL",
+    "PFE",
+    "IONQ",
+    "CMCSA",
     "AVGO",
     "CSCO",
-    "TXN",
-    "WMT",
-    "LLY",
-    "CRWD",
-    "V",
-    "MA",
-    "XOM",
-    "NFLX",
     "ORCL",
-    "MRNA",
-    "AMAT",
-    "IBM",
-    "WDC",
-    "TSM",
-    "MRVL",
-    "INTC",
-    "PANW",
+    "ASTS",
+    "AMD",
+    "HPE",
+    "HBAN",
+    "NKE",
+    "VZ",
     "PLTR",
-    "NUE",
-    "FTNT",
-    "ANET",
-    "JPM",
-    "BAC",
-    "CVX",
-    "JNJ",
+    "MRVL",
+    "MSFT",
+    "RKLB",
+    "OWL",
+    "NBIS",
     "KO",
-    "COST",
-    "CAT",
-    "GE",
-    "GEV",
-    "ABBV",
-    "QCOM",
-    "DELL",
-    "ASML",
-    "KLAC",
-    "GILD",
-    "UNH",
-    "HD",
-    "DIS"
+    "CPRT",
+    "NOW",
+    "CCL",
+    "DIS",
+    "PYPL",
+    "UPS",
+    "FTNT",
+    "MO",
+    "GE"
   ],
   "avoid": [
     {
-      "symbol": "FTNT",
-      "reason": "Despite a 9.65% five-session gain, the Dec 18 close finished below VWAP after a 5.76% session surge on 4.23x the prior session's volume, leaving a high-volatility breakout that needs confirmation."
+      "symbol": "ANET",
+      "reason": "The four-session gain is positive, but the current StockLens composite reading is below the normal inclusion threshold and the Dec 24 close remained slightly below VWAP; wait for broader confirmation."
     },
     {
       "symbol": "PANW",
-      "reason": "The stock gained 10.83% over five sessions but closed Dec 18 below VWAP after a sharp 4.61% session advance, so the latest close did not confirm the full intraday strength."
+      "reason": "Despite a positive four-session return and strong technical ranking, its current composite reading is weak and the Dec 24 close remained below VWAP, leaving the setup insufficiently balanced."
     },
     {
-      "symbol": "BSX",
-      "reason": "The stock declined 1.53% over five sessions and fell another 0.73% on Dec 18 while closing below VWAP, indicating weak relative momentum despite a high StockLens composite reading."
+      "symbol": "CRWD",
+      "reason": "The four-session advance is modest and the current composite reading remains below the normal threshold, so the technical rebound lacks enough cross-domain confirmation."
+    },
+    {
+      "symbol": "PLTR",
+      "reason": "The stock retains positive relative strength, but the Dec 24 close was below VWAP and the current reading flags a deep historical drawdown; elevated valuation and concentration risk make the risk/reward unattractive for a fresh swing entry."
+    },
+    {
+      "symbol": "SNDK",
+      "reason": "A 5.26% decline from Dec 18 to Dec 24, a close materially below VWAP and broad semiconductor weakness indicate deteriorating short-term momentum."
+    },
+    {
+      "symbol": "INTC",
+      "reason": "The stock fell 2.94% from Dec 18 to Dec 24 and closed below VWAP while semiconductor-sector performance remained weak."
+    },
+    {
+      "symbol": "TXN",
+      "reason": "A 2.07% four-session decline and a negative semiconductor-sector backdrop leave the short-term trend weaker than the stronger diversified candidates."
+    },
+    {
+      "symbol": "CVNA",
+      "reason": "The stock's four-session gain has stalled: it declined over the latest two-session comparison and closed below VWAP, weakening the continuation case."
+    },
+    {
+      "symbol": "BKNG",
+      "reason": "The stock was slightly negative over the four-session period and its current technical reading is neutral, with no clear momentum advantage."
     },
     {
       "symbol": "ABNB",
-      "reason": "A 2.76% five-session decline leaves the stock lagging the broad market rebound; the modest Dec 18 rise does not yet establish a renewed swing trend."
+      "reason": "A near-flat four-session return and neutral technical reading do not provide sufficient momentum confirmation for a swing entry."
     },
     {
-      "symbol": "REGN",
-      "reason": "A 1.08% five-session decline and only a 0.60% Dec 18 gain show limited participation in the broader rebound, with no clear momentum advantage for a swing entry."
+      "symbol": "BSX",
+      "reason": "Despite a positive four-session price move and a high composite reading, the current technical assessment is neutral and the fundamental profile remains mixed; prior observer feedback also flagged its weak relative-momentum confirmation."
+    },
+    {
+      "symbol": "RBLX",
+      "reason": "The sharp four-session rise is not supported by the current composite reading, which is materially below the normal threshold; the price expansion alone is not a sufficient swing thesis."
+    },
+    {
+      "symbol": "MP",
+      "reason": "The large four-session rebound conflicts with a weak current composite and fundamental reading, including negative net margin; the move is too volatile to treat as a confirmed high-quality setup."
+    },
+    {
+      "symbol": "USAR",
+      "reason": "The sharp four-session advance is accompanied by extremely weak current fundamental and technical readings and high volatility, making the apparent momentum unsuitable for a disciplined swing entry."
+    },
+    {
+      "symbol": "CLF",
+      "reason": "The strong short-term rebound conflicts with weak current fundamentals, including negative profitability and cash-flow yield; the price surge is not yet a reliable risk-adjusted setup."
+    },
+    {
+      "symbol": "XIFR",
+      "reason": "The extreme four-session price expansion and unusually large volume multiple indicate a highly unstable move; the close also finished marginally below VWAP, so the setup is not suitable for a conventional swing entry."
     }
   ]
 }
