@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-26",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 10,
+      "total": 70,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 0,
+      "total": 70,
+      "history_days": 14
+    },
+    {
+      "iteration": 3,
+      "matched": 12,
+      "total": 70,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 3,
+    "best_score": 0.6796
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- Low research matching efficiency: across multiple 70-item runs, matched counts are only 10 and 12, indicating a strict or misaligned filtering criteria against the external universe.\n- Earnings risk flags are present for PYPL and UPS; these should be actively filtered or avoided in tomorrow's candidate selection.\n- Watchlist overlap is high between DIS, FTNT, PYPL, and UPS across the provided research blocks; verify sector concentration risks before adding new exposure."
+}
