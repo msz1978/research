@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-28",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 12,
+      "total": 70,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 0,
+      "total": 70,
+      "history_days": 14
+    },
+    {
+      "iteration": 3,
+      "matched": 0,
+      "total": 70,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 3,
+    "best_score": 0.6155
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- Research module matched 12 out of 70 total items across history days, showing a relatively low extraction rate that should be verified for filtering efficiency tomorrow.\n- Watchlist and universe suggestions consistently feature CSCO, DIS, FTNT, PYPL, and UPS; ensure these continue to be vetted against sector-wide risks.\n- Earnings flags are specifically active on PYPL and UPS; prioritize verifying these catalysts before candidate selection tomorrow.\n- Avoid flags: monitor PYPL and UPS closely given their flagged earnings status to prevent adverse selection in upcoming trades."
+}
