@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-29",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 0,
+      "total": 70,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 0,
+      "total": 70,
+      "history_days": 14
+    },
+    {
+      "iteration": 3,
+      "matched": 0,
+      "total": 70,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 3,
+    "best_score": 0.991
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- Research module recorded 0 matches across 70 total items in each of the 3 historical tracking windows (14 days each), indicating a complete disconnect between external research candidates and actual trade execution.\n- Scores show high valuation consistency (0.8922 to 0.991), yet no research was utilized to drive positions, suggesting candidate selection is bypassing the research pipeline entirely.\n- Verify why the 210 total research items gathered over the 14-day periods resulted in zero matches before selecting new candidates tomorrow.\n- Adjust selection filters to ensure external research outputs overlap with tradable assets, as current candidate generation is yielding zero utilization."
+}
