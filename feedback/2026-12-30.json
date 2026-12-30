@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-30",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 0,
+      "total": 70,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 0,
+      "total": 70,
+      "history_days": 14
+    },
+    {
+      "iteration": 3,
+      "matched": 16,
+      "total": 70,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 3,
+    "best_score": 0.9919
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- Research module matched 16 out of 70 total items over 14 history days, with two separate tracking runs showing 0 matches out of 70.\n- Current active watchlists and universe suggestions include AAPL, AMZN, DIS, FTNT, GOOGL, MSFT, NVDA, PYPL, TSLA, and UPS.\n- Earnings flags are currently active for PYPL and UPS; verify filter compliance for these specific tickers tomorrow.\n- Sector focus and selection should prioritize non-earnings flagged candidates from the universe to avoid binary event risks."
+}
