@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "research_usage": [
+    {
+      "iteration": 1,
+      "matched": 0,
+      "total": 70,
+      "history_days": 14
+    },
+    {
+      "iteration": 2,
+      "matched": 0,
+      "total": 70,
+      "history_days": 14
+    },
+    {
+      "iteration": 3,
+      "matched": 12,
+      "total": 70,
+      "history_days": 14
+    }
+  ],
+  "eval": {
+    "iterations": 3,
+    "best_score": 0.9686
+  },
+  "paper_stats": {
+    "total_return": 0.07349491877955039,
+    "sharpe_ratio": 1.8569809173512375,
+    "max_drawdown": 2.3871178211559907,
+    "win_rate": 0.4
+  },
+  "observer_notes": "- Two of the three research modules returned **0 matches** out of 70 candidates each \u2013 a clear anomaly that suggests those modules are either mis\u2011configured or irrelevant to the current universe.  \n- The only active module matched **12 of 70** candidates and produced a watchlist of **CSCO, DIS, FTNT, PYPL, UPS**; note that **PYPL** and **UPS** are flagged for upcoming earnings, raising short\u2011term volatility risk.  \n- Sector concentration is heavy on **technology/communications (CSCO, FTNT, PYPL)** and **consumer services (DIS, UPS)**; verify tomorrow that exposure remains balanced and consider adding a sector\u2011diversification filter.  \n- Filter out any tickers with active **earnings flags** (PYPL, UPS) unless a specific earnings\u2011play rule is implemented."
+}
